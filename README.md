@@ -60,30 +60,25 @@ AI-powered movie suggestion engine.
 
 ## 💼 Experience  
 
-🔷 **Blockchain Developer @ QoraNet**  
-📅 Jun 2025 – Present | Remote  
-- dApp development with Rust & Solidity  
-- Smart contract design & testing  
-- Backend scalability optimization  
-
-🔷 **Full Stack Developer Intern @ AUSBiz Consultancy (ECA Bootcamp)**  
-📅 Jan 2024 – Mar 2024 | Sydney  
 - MERN stack development (REST APIs, MongoDB schemas, React UIs)  
 - Agile collaboration with Git
-- [![An image of @eshaanbyte's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/eshaanbyte)](https://holopin.io/@eshaanbyte)
+
 
 ---
 
 ## 📊 GitHub Stats  
 
-![Eshaan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Eshaan-byte&show_icons=true&theme=radical)  
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Eshaan-byte&layout=compact&theme=radical)  
-![GitHub Streak](https://streak-stats.demolab.com?user=Eshaan-byte&theme=radical&hide_border=true)  
+
+
+
+
+
 
 ---
 
 ## 🎓 Education  
-🎓 Bachelor of Information Technology – Victoria University, Sydney (2023 – Present)  
+🎓 Bachelor of Technology IN Computer Science   
 
 ---
 
